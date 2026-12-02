@@ -1,0 +1,9 @@
+# Byte pin: the vendored skill tree must not be rewritten by a checkout.
+# Without this, a Windows clone turns LF into CRLF and every hash below misses.
+#
+# One file is CRLF on purpose. Upstream's own .gitattributes says
+# `*.cmd text eol=crlf`, so `scripts/impeccable.cmd` ships as CRLF even though
+# its blob is LF — 60 of the 61 files match their blob exactly, this one matches
+# the checkout rule instead. A batch file with LF line endings is a class of bug
+# nobody wants to debug on `for /f` and `goto`.
+skills/** -text

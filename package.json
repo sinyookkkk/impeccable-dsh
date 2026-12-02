@@ -1,0 +1,35 @@
+{
+  "name": "impeccable-dsh",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "The Impeccable design vocabulary skill for DeepSeek Harness",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.3-alpha.2 <0.3.0"
+  },
+  "files": [
+    "index.js",
+    "bin",
+    "cordis.patch.yml",
+    "skills",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "UPSTREAM.md",
+    "UPSTREAM-LICENSE.md",
+    "UPSTREAM-NOTICE.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "Apache-2.0"
+}

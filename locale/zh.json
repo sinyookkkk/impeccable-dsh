@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Impeccable 设计评审",
+    "description": "一套给编码 agent 的设计词汇：生成、评审、打磨、简化、加固界面，覆盖 UX、层级、排版、配色、动效、文案、可访问性与响应式，并能把设计系统沉淀成 DESIGN.md。",
+    "detail": "docs/DETAIL.md"
+  }
+}

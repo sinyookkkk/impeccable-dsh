@@ -1,0 +1,8 @@
+# impeccable-dsh bundle layer.
+#
+# Installing this package appends it to `dsh.profile.bundles`; the loader then
+# applies this patch, which mounts the package once on the host plane. The skill
+# registry is global there, so every agent preset sees `impeccable`.
+- insert:
+    - id: impeccable-dsh
+      name: 'impeccable-dsh'
